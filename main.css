@@ -704,18 +704,88 @@ padding-bottom: 4px;
 
 }
 
+/* readability */
+/* body text: left-aligned, comfortable width, larger */
+.img-info .textbox_1,
+.img-info .textbox_2 {
+  padding-left: 24px;
+  padding-right: 24px;
+}
 
+.img-info .textbox_1 p,
+.img-info .textbox_2 p,
+.img-info .textbox_1 ul,
+.img-info .textbox_2 ul {
+  max-width: 34em;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 0;
+  padding-right: 0;
+  text-align: left;
+  font-size: 16px;
+  line-height: 1.6;
+}
 
+.img-info .textbox_1 ul,
+.img-info .textbox_2 ul {
+  list-style-type: disc;
+  padding-left: 1.2em;
+}
 
+.img-info .textbox_1 ul li,
+.img-info .textbox_2 ul li {
+  padding-bottom: 6px;
+}
 
+.img-info .textbox_1 p,
+.img-info .textbox_2 p {
+  padding-bottom: 14px;
+}
 
+/* project lists and section headings */
+.img-info .dropdown-content_intext p {
+  font-size: 14px;
+}
 
+.img-info h2,
+.img-info h3,
+.img-info h4 {
+  font-size: 16px;
+}
 
+/* header */
+.logo {
+  font-size: 14px;
+}
 
+.navbar_right {
+  font-size: 12px;
+}
 
+@media only screen and (min-width: 800px) {
+  .logo {
+    font-size: 16px;
+  }
 
+  .navbar_right {
+    font-size: 14px;
+  }
 
+  .img-info h2 {
+    font-size: 18px;
+  }
+}
 
+@media only screen and (max-width: 700px) {
+  .logo {
+    font-size: 13px;
+  }
 
-
-
+  .navbar_right {
+    font-size: 11px;
+    float: none;
+    clear: both;
+    padding: 0 4% 3% 4%;
+    opacity: 0.8;
+  }
+}
