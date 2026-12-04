@@ -1,51 +1,77 @@
 <!DOCTYPE html>
-<html lang="de" dir="ltr">
+<html lang="de">
   <head>
     <meta charset="utf-8">
-    <meta name="description" content="Website der Diplom-Restauratorin Anja Maria Gundermann ">
-    <meta name="author" content="Anja Maria Gundermann">
-    <meta name="tag" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>Impressum – Anja M. Gundermann</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="preload" href="../fonts/montserrat-500-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" type="text/css" href="../main.css">
+    <meta name="description" content="Impressum der Diplom-Restauratorin Anja M. Gundermann.">
+    <meta name="author" content="Anja Maria Gundermann">
+    <meta name="theme-color" content="#262523">
+    <link rel="icon" href="../favicon.ico">
+    <link rel="preload" href="../fonts/montserrat-latin-var.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../main.css">
+    <meta name="robots" content="noindex">
   </head>
   <body>
-    <header>
-      <div class="navbar">
-        <div class="logo">
-          <p>Anja M. Gundermann </p>
-          <p>Diplom-Restauratorin</p>
-        </div> 
-        <div class="navbar_right">
-            <a href="../index.html"><p>Zurück</p></a>
-        </div> 
+    <a class="skip-link" href="#main">Zum Inhalt springen</a>
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="../index.html">
+          <span class="brand-name">Anja M. Gundermann</span>
+          <span class="brand-title">Diplom-Restauratorin</span>
+        </a>
+        <nav class="site-nav" aria-label="Hauptnavigation">
+          <ul>
+            <li><a href="../index.html#ueber-mich">Über mich</a></li>
+            <li><a href="../index.html#fachgebiete">Fachgebiete</a></li>
+            <li><a href="../index.html#kontakt">Kontakt</a></li>
+          </ul>
+        </nav>
       </div>
-   </header>
+    </header>
 
+    <main id="main">
+      <div class="page-head container">
+        <a class="back" href="../index.html">← Zur Startseite</a>
+        <h1>Impressum</h1>
+      </div>
 
-   <div class="wrapper">
-       
-      <article class="img-info">
-        <h2 id="start">
-          Impressum
-        </h2>
-        <div class="textbox_1">
-        <ul>
-        <li>Anja Maria Gundermann</li>
-        <li>Freiberufliche Diplom-Restauratorin</li>
-        <li>Strandweg 1a, 17498 Mesekenhagen</li>
-        <li>0173 7085656</li>
-        <li>anjagun@t-online.de</li>
+      <div class="container legal">
+        <dl class="contact-list">
+          <div>
+            <dt>Name</dt>
+            <dd>Anja Maria Gundermann<br>Freiberufliche Diplom-Restauratorin</dd>
+          </div>
+          <div>
+            <dt>Anschrift</dt>
+            <dd>Strandweg 1a<br>17498 Mesekenhagen</dd>
+          </div>
+          <div>
+            <dt>Telefon</dt>
+            <dd><a href="tel:+491737085656">0173 7085656</a></dd>
+          </div>
+          <div>
+            <dt>E-Mail</dt>
+            <dd><a href="mailto:anjagun@t-online.de">anjagun@t-online.de</a></dd>
+          </div>
+        </dl>
+        <img src="../img/impressum1.jpeg" alt="Anja M. Gundermann" width="1280" height="960" loading="lazy" decoding="async">
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="brand">
+          <span class="brand-name">Anja M. Gundermann</span>
+          <span class="brand-title">Diplom-Restauratorin</span>
+        </div>
+        <ul class="footer-links">
+          <li><a href="mailto:anjagun@t-online.de">anjagun@t-online.de</a></li>
+          <li><a href="tel:+491737085656">0173 7085656</a></li>
+          <li><a href="../dir/impressum.html">Impressum</a></li>
         </ul>
       </div>
-      </article>
-      <row>
-        <div class="column_1">
-          <img src="../img/impressum1.jpeg" alt="Anja M. Gundermann" loading="lazy">
-
-        </div>
-
-      </row>
-    </div>
+    </footer>
+    <script src="../js/site.js" defer></script>
   </body>
+</html>
