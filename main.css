@@ -281,6 +281,17 @@ h3 {
   grid-template-columns: 6fr 5fr;
 }
 
+/* let long words (e.g. the e-mail address) wrap instead of widening the column */
+.split > *,
+.legal > * {
+  min-width: 0;
+}
+
+.contact-list dd,
+.footer-links a {
+  overflow-wrap: anywhere;
+}
+
 .split-media img {
   width: 100%;
   aspect-ratio: 4 / 5;
