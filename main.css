@@ -1,4 +1,10 @@
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap');
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('fonts/montserrat-500-latin.woff2') format('woff2');
+}
 
 
 /* For mobile phones: */
@@ -284,12 +290,31 @@ padding-bottom: 4px;
   padding: 4px;
 }
 
+/* dropdown arrow */
+.dropdown_intext h3::after {
+  content: " \25BE";
+  display: inline-block;
+  text-decoration: none;
+  margin-left: 6px;
+  transition: transform 0.2s;
+}
+
+.dropdown_intext:hover h3::after {
+  transform: rotate(180deg);
+}
+
+/* clickable contact links */
+.img-info a[href^="mailto:"],
+.img-info a[href^="tel:"] {
+  color: inherit;
+}
+
 /* dropdown in text */
 .dropdown_intext {
   position: relative;
   display: inline-block;
   width: 100%;
-  cursor: pinter;
+  cursor: pointer;
 }
 
 
